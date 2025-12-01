@@ -1,0 +1,5 @@
+{
+  "name": "ReelGenius AI",
+  "description": "An AI-powered agent that hunts down the latest Instagram & TikTok trends using Google Search and generates viral Reel scripts with CapCut template suggestions.",
+  "requestFramePermissions": []
+}
